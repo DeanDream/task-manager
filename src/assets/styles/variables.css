@@ -1,0 +1,139 @@
+/* ========================================
+   Design Tokens — Light & Dark Theme
+   ======================================== */
+
+:root {
+  /* Colors - Surface */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f7f7f5;
+  --bg-tertiary: #f0f0ee;
+  --bg-hover: #efefed;
+  --bg-active: #e8e8e5;
+
+  /* Colors - Text */
+  --text-primary: #37352f;
+  --text-secondary: #787774;
+  --text-tertiary: #b4b4b0;
+  --text-inverse: #ffffff;
+
+  /* Colors - Border & Divider */
+  --border: #e3e3e0;
+  --border-strong: #d3d3d0;
+  --divider: #ebebea;
+
+  /* Colors - Category */
+  --color-work: #2f80ed;
+  --color-work-bg: #e7f0fd;
+  --color-personal: #27ae60;
+  --color-personal-bg: #e6f6ed;
+  --color-learning: #9b59b6;
+  --color-learning-bg: #f3ecf7;
+
+  /* Colors - Semantic */
+  --color-danger: #eb5757;
+  --color-danger-bg: #fde8e8;
+  --color-success: #27ae60;
+  --color-warning: #f2994a;
+  --color-pomodoro: #eb5757;
+  --color-pomodoro-bg: #fde8e8;
+  --color-break: #27ae60;
+  --color-break-bg: #e6f6ed;
+
+  /* Colors - Interactive */
+  --color-accent: #2f80ed;
+  --color-accent-hover: #2672d4;
+  --color-accent-bg: #e7f0fd;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
+  --shadow-drag: 0 12px 36px rgba(0, 0, 0, 0.16);
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* Typography */
+  --font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.8125rem;
+  --font-size-base: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --line-height: 1.6;
+
+  /* Layout */
+  --header-height: 56px;
+  --sidebar-width: 320px;
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+  --transition-slow: 350ms ease;
+}
+
+/* ========================================
+   Dark Theme Overrides
+   ======================================== */
+[data-theme='dark'] {
+  --bg-primary: #191919;
+  --bg-secondary: #202020;
+  --bg-tertiary: #2a2a2a;
+  --bg-hover: #2f2f2f;
+  --bg-active: #383838;
+
+  --text-primary: #ffffffcf;
+  --text-secondary: #ffffff73;
+  --text-tertiary: #ffffff3d;
+  --text-inverse: #191919;
+
+  --border: #ffffff14;
+  --border-strong: #ffffff24;
+  --divider: #ffffff0f;
+
+  --color-work: #529cff;
+  --color-work-bg: #1a2e4a;
+  --color-personal: #4ade80;
+  --color-personal-bg: #1a3a2a;
+  --color-learning: #c084fc;
+  --color-learning-bg: #2d1f3d;
+
+  --color-danger: #ff6b6b;
+  --color-danger-bg: #3d1f1f;
+  --color-pomodoro: #ff6b6b;
+  --color-pomodoro-bg: #3d1f1f;
+  --color-break: #4ade80;
+  --color-break-bg: #1a3a2a;
+
+  --color-accent: #529cff;
+  --color-accent-hover: #6aadff;
+  --color-accent-bg: #1a2e4a;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.2);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.5);
+  --shadow-drag: 0 12px 36px rgba(0, 0, 0, 0.6);
+}

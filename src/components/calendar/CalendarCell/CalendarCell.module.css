@@ -1,0 +1,108 @@
+.cell {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--bg-primary);
+  transition: all var(--transition-fast);
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.cell:hover {
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-xs);
+}
+
+.over {
+  border-color: var(--color-accent) !important;
+  background: var(--color-accent-bg) !important;
+  box-shadow: var(--shadow-sm);
+}
+
+.otherMonth {
+  opacity: 0.4;
+}
+
+.today {
+  border-color: var(--color-accent);
+}
+
+/* Weekly variant */
+.weekly {
+  min-height: 120px;
+  padding: var(--space-2);
+  gap: var(--space-1);
+}
+
+/* Monthly variant */
+.monthly {
+  min-height: 90px;
+  padding: var(--space-2);
+  gap: 2px;
+}
+
+.dateLabel {
+  display: flex;
+  align-items: center;
+  padding-bottom: var(--space-1);
+}
+
+.dateNum {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--text-secondary);
+}
+
+.todayNum {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: var(--radius-full);
+  background: var(--color-accent);
+  color: white;
+  font-weight: var(--font-weight-semibold);
+}
+
+.tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  overflow: hidden;
+}
+
+/* Monthly dots */
+.dot {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 1px var(--space-1);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.dotIndicator {
+  width: 6px;
+  height: 6px;
+  border-radius: var(--radius-full);
+  background: var(--cat-color);
+  flex-shrink: 0;
+}
+
+.dotLabel {
+  font-size: 11px;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.4;
+}
+
+.more {
+  font-size: 11px;
+  color: var(--text-tertiary);
+  padding-left: var(--space-1);
+}
