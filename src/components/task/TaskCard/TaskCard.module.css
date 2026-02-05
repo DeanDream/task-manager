@@ -142,6 +142,8 @@
   opacity: 0;
   transition: opacity var(--transition-fast);
   flex-shrink: 0;
+  position: relative;
+  z-index: 10;
 }
 
 .actionBtn {
@@ -153,6 +155,8 @@
   border-radius: var(--radius-sm);
   color: var(--text-tertiary);
   transition: all var(--transition-fast);
+  position: relative;
+  z-index: 10;
 }
 
 .actionBtn:hover {

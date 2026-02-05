@@ -29,7 +29,11 @@ export function TaskCard({ task, dragHandleProps, onEdit, onBindPomodoro, compac
         )}
         <button
           className={styles.checkbox}
-          onClick={() => toggleComplete(task.id)}
+          onClick={(e) => {
+            e.stopPropagation();
+            toggleComplete(task.id);
+          }}
+          onPointerDown={(e) => e.stopPropagation()}
           aria-label={task.completed ? '標記未完成' : '標記完成'}
         >
           {task.completed && <Check size={12} strokeWidth={3} />}
@@ -58,7 +62,11 @@ export function TaskCard({ task, dragHandleProps, onEdit, onBindPomodoro, compac
         {onBindPomodoro && !task.completed && (
           <button
             className={styles.actionBtn}
-            onClick={() => onBindPomodoro(task.id)}
+            onClick={(e) => {
+              e.stopPropagation();
+              onBindPomodoro(task.id);
+            }}
+            onPointerDown={(e) => e.stopPropagation()}
             title="綁定番茄鐘"
           >
             <Timer size={14} />
@@ -67,7 +75,11 @@ export function TaskCard({ task, dragHandleProps, onEdit, onBindPomodoro, compac
         {onEdit && (
           <button
             className={styles.actionBtn}
-            onClick={() => onEdit(task)}
+            onClick={(e) => {
+              e.stopPropagation();
+              onEdit(task);
+            }}
+            onPointerDown={(e) => e.stopPropagation()}
             title="編輯"
           >
             <Pencil size={14} />
@@ -75,7 +87,11 @@ export function TaskCard({ task, dragHandleProps, onEdit, onBindPomodoro, compac
         )}
         <button
           className={`${styles.actionBtn} ${styles.deleteBtn}`}
-          onClick={() => deleteTask(task.id)}
+          onClick={(e) => {
+            e.stopPropagation();
+            deleteTask(task.id);
+          }}
+          onPointerDown={(e) => e.stopPropagation()}
           title="刪除"
         >
           <Trash2 size={14} />
